@@ -1,10 +1,5 @@
-<!-- Cabeçalho animado: troca sozinho entre tema claro e escuro -->
 <a name="topo"></a>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
-  <img alt="Davi Gomes — Python, dados e machine learning" src="assets/header-light.svg" width="100%">
-</picture>
+<img alt="Davi Gomes — Python, dados e machine learning" src="assets/header-dark.svg" width="100%">
 
 <p align="center">
   <a href="#sobre"><b>sobre</b></a> ·
